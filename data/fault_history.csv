@@ -1,0 +1,7 @@
+fault_id,coach_id,fault_date,symptom,severity,action_taken
+F-101,CR-101,2025-10-12,Vibration in axle box 2,Warning,Inspected bearing; repacked grease and re-torqued.
+F-102,CR-101,2025-11-20,Temperature spike on axle box 3,Critical,Replaced axle roller bearing assembly.
+F-103,CR-102,2025-08-15,HVAC blower motor failure,Warning,Replaced blower fan motor capacitor.
+F-104,CR-103,2026-02-18,Yaw damper oil leakage,Warning,Replaced complete yaw damper unit on bogie 1.
+F-105,CR-104,2025-05-12,Wheel flat spots detected,Critical,Sent coach for emergency wheel turning.
+F-106,CR-102,2026-01-20,High cabin humidity and low cooling,Warning,Cleared clogged condensate drain and cleaned filter.

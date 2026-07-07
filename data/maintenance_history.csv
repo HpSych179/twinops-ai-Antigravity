@@ -1,0 +1,8 @@
+record_id,coach_id,maintenance_date,maintenance_type,parts_replaced,notes
+M-101,CR-101,2025-12-15,Routine Overhaul,Brake Pads,Replaced secondary suspension spring and brake pads.
+M-102,CR-101,2026-03-20,Wheel Turning,None,Turned wheel profile to correct flange wear.
+M-103,CR-102,2025-11-05,AC Inspection,Compressor Valve,Replaced HVAC compressor valve and recharged refrigerant.
+M-104,CR-103,2026-01-10,Bogie Inspection,Damper Bushings,Replaced worn yaw damper bushings and primary springs.
+M-105,CR-104,2026-04-18,Electrical Overhaul,Coupler Cables,Inspected under-slung battery box and replaced coupler cables.
+M-106,CR-105,2026-05-02,Routine Inspection,None,General inspection completed. Brake shoe wear is normal (35%).
+M-107,CR-102,2026-02-14,Brake System Service,Brake Discs,Replaced passenger emergency brake valve and front brake discs.
